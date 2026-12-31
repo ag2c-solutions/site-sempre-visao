@@ -2,7 +2,7 @@
 title: "Feliz Ano Novo 2027: Metas para Cuidar da Sua Visão"
 description: "Que 2027 traga novos horizontes e muita saúde! Veja nossa mensagem de Ano Novo, cuidados essenciais no Réveillon e 5 metas para proteger seus olhos."
 slug: "feliz-ano-novo-2027-metas-saude-ocular-reveillon"
-imageUrl: "/placeholder.svg"
+imageUrl: "/images/blog/feliz_ano_novo_2027_capa.jpg"
 date: "2026-12-28"
 tags: ["Ano Novo", "Institucional", "Prevenção"]
 ---
